@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="es">
+<head>
+    <meta charset="utf-8">
+    <title>Multimedia 2 - Videos YouTube | Luz Alvarenga</title>
+
+    <link rel="stylesheet" href="../statics/styles.css">
+
+    <style>
+        /* CONTENEDOR GENERAL */
+        .media-section {
+            max-width: 1200px;
+            margin: 40px auto;
+            padding: 20px;
+            text-align: center;
+        }
+
+        /* GRID DE VIDEOS */
+        .videos-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+            gap: 20px;
+            margin-bottom: 40px;
+        }
+
+        /* TARJETAS DE VIDEOS */
+        .card {
+            background: rgba(255, 255, 255, 0.12);
+            padding: 15px;
+            border-radius: 12px;
+            backdrop-filter: blur(6px);
+            box-shadow: 0 4px 10px rgba(0,0,0,0.3);
+        }
+
+        h2 {
+            margin-bottom: 15px;
+            color: #fff;
+        }
+    </style>
+</head>
+
+<body>
+<div id="particles-js"></div>
+
+<h1 style="text-align:center; margin-top:20px;">Videos de YouTube - Luz Alvarenga</h1>
+
+<div class="media-section">
+
+    <h2>Videos Destacados</h2>
+    <div class="videos-grid">
+
+        <!-- VIDEO 1 -->
+<div class="card">
+    <iframe width="100%" height="250" src="https://www.youtube.com/embed/BpOaT0Fhg6I" allowfullscreen></iframe>
+</div>
+
+<!-- VIDEO 2 -->
+<div class="card">
+    <iframe width="100%" height="250" src="https://www.youtube.com/embed/7nUvH0DCDJc" allowfullscreen></iframe>
+</div>
+
+<!-- VIDEO 3 -->
+<div class="card">
+    <iframe width="100%" height="250" src="https://www.youtube.com/embed/RxR68UwAG1s?start=3" allowfullscreen></iframe>
+</div>
+
+
+    </div>
+</div>
+
+<div style="text-align:center;">
+    <a class="btn-inicio" href="../index.html">Volver al Inicio</a>
+</div>
+
+<!-- PARTICLES -->
+<script src="https://cdn.jsdelivr.net/npm/particles.js"></script>
+<script>
+particlesJS({
+  "particles": {
+    "number": { "value": 80 },
+    "size": { "value": 3 },
+    "move": { "speed": 2 }
+  }
+});
+</script>
+
+</body>
+</html>

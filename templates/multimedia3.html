@@ -1,0 +1,125 @@
+<!doctype html>
+<html lang="es">
+<head>
+    <meta charset="utf-8">
+    <title>Multimedia 3 - Videos y Audios | Luz Alvarenga</title>
+
+    <link rel="stylesheet" href="../statics/styles.css">
+
+    <style>
+        /* CONTENEDOR GENERAL */
+        .media-section {
+            max-width: 1200px;
+            margin: 40px auto;
+            padding: 20px;
+            text-align: center;
+        }
+
+        /* GRID DE VIDEOS */
+        .videos-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+            gap: 20px;
+            margin-bottom: 40px;
+        }
+
+        /* GRID DE AUDIOS */
+        .audios-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 15px;
+            margin-bottom: 40px;
+        }
+
+        /* TARJETAS (videos y audios) */
+        .card {
+            background: rgba(255, 255, 255, 0.12);
+            padding: 15px;
+            border-radius: 12px;
+            backdrop-filter: blur(6px);
+            box-shadow: 0 4px 10px rgba(0,0,0,0.3);
+        }
+
+        h2 {
+            margin-bottom: 15px;
+            color: #fff;
+        }
+    </style>
+</head>
+
+<body>
+<div id="particles-js"></div>
+
+<h1 style="text-align:center; margin-top:20px;">Videos y Audios - Luz Alvarenga</h1>
+
+<div class="media-section">
+
+    <!-- VIDEOS -->
+    <h2>Videos MP4</h2>
+    <div class="videos-grid">
+        <div class="card">
+            <video controls width="100%">
+                <source src="https://samplelib.com/lib/preview/mp4/sample-5s.mp4" type="video/mp4">
+            </video>
+        </div>
+
+        <div class="card">
+            <video controls width="100%">
+                <source src="https://samplelib.com/lib/preview/mp4/sample-10s.mp4" type="video/mp4">
+            </video>
+        </div>
+
+        <div class="card">
+            <video controls width="100%">
+                <source src="https://samplelib.com/lib/preview/mp4/sample-20s.mp4" type="video/mp4">
+            </video>
+        </div>
+    </div>
+
+    <!-- AUDIOS -->
+    <h2>Audios MP3</h2>
+    <div class="audios-grid">
+
+        <div class="card">
+            <audio controls style="width:100%;">
+                <source src="https://www.soundhelix.com/examples/mp3/SoundHelix-Song-1.mp3" type="audio/mp3">
+            </audio>
+        </div>
+
+        <div class="card">
+            <audio controls style="width:100%;">
+                <source src="https://www.soundhelix.com/examples/mp3/SoundHelix-Song-2.mp3" type="audio/mp3">
+            </audio>
+        </div>
+
+        <div class="card">
+            <audio controls style="width:100%;">
+                <source src="https://www.soundhelix.com/examples/mp3/SoundHelix-Song-3.mp3" type="audio/mp3">
+            </audio>
+        </div>
+
+    </div>
+
+</div>
+
+<br>
+<div style="text-align:center;">
+    <a class="btn-inicio" href="../index.html">Volver al Inicio</a>
+</div>
+
+<!-- PARTICLES -->
+<script src="https://cdn.jsdelivr.net/npm/particles.js"></script>
+<script>
+particlesJS({
+  "particles": {
+    "number": { "value": 80 },
+    "size": { "value": 3 },
+    "move": { "speed": 2 }
+  }
+});
+</script>
+
+</body>
+</html>
+
+

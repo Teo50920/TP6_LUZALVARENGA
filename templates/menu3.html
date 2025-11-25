@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="es">
+<head>
+    <meta charset="utf-8">
+    <title>Menú 3 - Luz Alvarenga</title>
+    <link rel="stylesheet" href="../statics/styles.css">
+    <style>
+        body { text-align:center; font-family: 'Poppins', sans-serif; background:#111; color:#fff; }
+        h1 { margin-top:20px; }
+
+        .dropdown-minimal { display:inline-block; margin:20px; }
+        .dropdown-minimal button {
+            background:#333;
+            color:#fff;
+            padding:12px 22px;
+            border:none;
+            border-radius:8px;
+            cursor:pointer;
+        }
+
+        .dropdown-minimal-content {
+            display:none; /* oculto al inicio */
+            margin-top:20px;
+            grid-template-columns: repeat(auto-fit, minmax(180px,1fr));
+            gap:15px;
+            justify-items:center;
+        }
+
+        .dropdown-minimal-content a {
+            display:block;
+            width:160px;
+            padding:12px;
+            background:#222;
+            color:#fff;
+            text-decoration:none;
+            border-radius:10px;
+            font-weight:500;
+            transition:0.3s;
+            box-shadow:0 2px 8px rgba(0,0,0,0.3);
+        }
+
+        .dropdown-minimal-content a:hover {
+            background:#444;
+            transform:translateY(-2px);
+        }
+    </style>
+</head>
+
+<body>
+<h1>Menú Minimalista - Luz Alvarenga</h1>
+
+<div class="dropdown-minimal">
+    <button>Secciones Multimedia</button>
+    <div class="dropdown-minimal-content">
+        <a href="multimedia1.html">Mapas</a>
+        <a href="multimedia2.html">Videos</a>
+        <a href="multimedia3.html">Multimedia</a>
+    </div>
+</div>
+
+<div style="margin-top:30px;">
+    <a class="btn-inicio" href="../index.html">Volver al Inicio</a>
+</div>
+
+<script>
+const dropdown3 = document.querySelector('.dropdown-minimal');
+const btn3 = dropdown3.querySelector('button');
+const content3 = dropdown3.querySelector('.dropdown-minimal-content');
+
+content3.style.display = 'none';
+
+btn3.addEventListener('click', ()=>{ 
+    content3.style.display = content3.style.display==='grid'?'none':'grid'; 
+});
+
+window.addEventListener('click', e=>{ 
+    if(!dropdown3.contains(e.target)) content3.style.display='none'; 
+});
+</script>
+</body>
+</html>

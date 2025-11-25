@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="es">
+<head>
+    <meta charset="utf-8">
+    <title>Menú 1 - Luz Alvarenga</title>
+    <link rel="stylesheet" href="../statics/styles.css">
+    <style>
+        body { text-align:center; font-family: 'Poppins', sans-serif; background:#0d0d0d; color:#fff; }
+        h1 { margin-top:20px; }
+
+        .dropdown-card { display:inline-block; margin:20px; }
+        .dropdown-card button {
+            background: #6c5ce7;
+            color:#fff;
+            padding: 12px 22px;
+            border:none;
+            border-radius:10px;
+            cursor:pointer;
+            font-size:1rem;
+        }
+
+        .dropdown-card-content {
+            display: none; /* oculto al inicio */
+            margin-top:20px;
+            grid-template-columns: repeat(auto-fit, minmax(200px,1fr));
+            gap:20px;
+            justify-items:center;
+        }
+
+        .dropdown-card-content a {
+            display:block;
+            width: 180px;
+            padding:15px;
+            background: rgba(255,255,255,0.1);
+            border-radius:12px;
+            text-decoration:none;
+            color:#fff;
+            font-weight:600;
+            transition:0.3s;
+            box-shadow:0 4px 10px rgba(0,0,0,0.3);
+        }
+
+        .dropdown-card-content a:hover {
+            background:#8e71ff;
+            transform:translateY(-3px);
+        }
+    </style>
+</head>
+
+<body>
+<h1>Menú Estilo Tarjetas - Luz Alvarenga</h1>
+
+<div class="dropdown-card">
+    <button>Secciones Multimedia</button>
+    <div class="dropdown-card-content">
+        <a href="multimedia1.html">Multimedia 1 – Mapas</a>
+        <a href="multimedia2.html">Multimedia 2 – YouTube</a>
+        <a href="multimedia3.html">Multimedia 3 – MP4 / Audio</a>
+    </div>
+</div>
+
+<div style="margin-top:30px;">
+    <a class="btn-inicio" href="../index.html">Volver al Inicio</a>
+</div>
+
+<script>
+const dropdown1 = document.querySelector('.dropdown-card');
+const btn1 = dropdown1.querySelector('button');
+const content1 = dropdown1.querySelector('.dropdown-card-content');
+
+content1.style.display = 'none';
+
+btn1.addEventListener('click', () => {
+    content1.style.display = content1.style.display === 'grid' ? 'none' : 'grid';
+});
+
+window.addEventListener('click', e => {
+    if(!dropdown1.contains(e.target)) content1.style.display = 'none';
+});
+</script>
+</body>
+</html>

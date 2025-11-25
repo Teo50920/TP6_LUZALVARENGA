@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="es">
+<head>
+    <meta charset="utf-8">
+    <title>Menú 2 - Luz Alvarenga</title>
+    <link rel="stylesheet" href="../statics/styles.css">
+    <style>
+        body { text-align:center; font-family: 'Poppins', sans-serif; background:#0a0a0a; color:#0ff; }
+        h1 { margin-top:20px; text-shadow:0 0 8px #0ff; }
+
+        .dropdown-neon { display:inline-block; margin:20px; }
+        .dropdown-neon button {
+            background:#00fff7;
+            color:#000;
+            padding:12px 22px;
+            border:none;
+            border-radius:10px;
+            cursor:pointer;
+            font-weight:bold;
+            text-shadow:0 0 5px #0ff;
+        }
+
+        .dropdown-neon-content {
+            display:none; /* oculto al inicio */
+            margin-top:20px;
+            grid-template-columns: repeat(auto-fit, minmax(200px,1fr));
+            gap:20px;
+            justify-items:center;
+        }
+
+        .dropdown-neon-content a {
+            display:block;
+            width:180px;
+            padding:15px;
+            background:#111;
+            color:#0ff;
+            text-decoration:none;
+            border-radius:12px;
+            text-shadow:0 0 6px #0ff;
+            box-shadow:0 0 10px #0ff;
+            font-weight:600;
+            transition:0.3s;
+        }
+
+        .dropdown-neon-content a:hover {
+            background:#0ff;
+            color:#000;
+            transform:translateY(-3px);
+            text-shadow:none;
+        }
+    </style>
+</head>
+
+<body>
+<h1>Menú Estilo Neón - Luz Alvarenga</h1>
+
+<div class="dropdown-neon">
+    <button>Secciones Multimedia</button>
+    <div class="dropdown-neon-content">
+        <a href="multimedia1.html">Multimedia 1 – Mapas</a>
+        <a href="multimedia2.html">Multimedia 2 – YouTube</a>
+        <a href="multimedia3.html">Multimedia 3 – MP4 / Audio</a>
+    </div>
+</div>
+
+<div style="margin-top:30px;">
+    <a class="btn-inicio" href="../index.html">Volver al Inicio</a>
+</div>
+
+<script>
+const dropdown2 = document.querySelector('.dropdown-neon');
+const btn2 = dropdown2.querySelector('button');
+const content2 = dropdown2.querySelector('.dropdown-neon-content');
+
+content2.style.display = 'none';
+
+btn2.addEventListener('click', ()=>{ 
+    content2.style.display = content2.style.display==='grid'?'none':'grid'; 
+});
+
+window.addEventListener('click', e=>{ 
+    if(!dropdown2.contains(e.target)) content2.style.display='none'; 
+});
+</script>
+</body>
+</html>
+
+
+
